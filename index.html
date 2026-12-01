@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 
 <title>Formula Coupang — запуск магазина на Coupang за 8 недель · Андрей</title>
-<meta name="description" content="Пошаговая система запуска магазина на Coupang для русскоязычных в Корее. 8 недель, личное сопровождение, без знания корейского. За один месяц — ₩22 844 330 продаж и 1 733 заказа.">
+<meta name="description" content="Пошаговая система запуска магазина на Coupang для русскоязычных в Корее. 8 недель, личное сопровождение, без знания корейского. За один месяц — ₩22 844 330 продаж и 1 733 заказа.">
 <link rel="canonical" href="https://andrey-coupang.com/formula-coupang/">
 
 <meta property="og:type" content="website">
@@ -13,7 +13,7 @@
 <meta property="og:locale" content="ru_RU">
 <meta property="og:url" content="https://andrey-coupang.com/formula-coupang/">
 <meta property="og:title" content="Свой магазин на Coupang за 8 недель">
-<meta property="og:description" content="Без корейского языка и без опыта продаж. По той же системе, на которой я веду два магазина — ₩25 858 760 продаж.">
+<meta property="og:description" content="Без корейского языка и без опыта продаж. По той же системе, на которой я веду два магазина — ₩25 858 760 продаж.">
 <meta property="og:image" content="https://andrey-coupang.com/formula-coupang/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -386,6 +386,14 @@ td.win{background:rgba(255,165,60,.05);color:var(--acc-2);font-weight:700}
 tbody th{font-weight:700;color:var(--txt);text-transform:none;letter-spacing:0;font-size:14.5px;background:none}
 td{color:var(--dim)}
 tbody tr:last-child th,tbody tr:last-child td{border-bottom:none}
+@media(max-width:620px){
+  table{min-width:0;table-layout:fixed}
+  th,td{padding:12px 6px;font-size:11.5px;line-height:1.3;hyphens:manual}
+  th:first-child{width:28%;padding-left:12px}
+  thead th{font-size:9px;letter-spacing:.04em}
+  tbody th{font-size:11.5px}
+  .shot-w::after{content:'← листайте вбок · нажмите, чтобы увеличить →';display:block;position:sticky;left:0;margin-top:8px;text-align:center;font-size:11px;color:var(--faint)}
+}
 
 /* ── Цена ── */
 .price{display:grid;grid-template-columns:1.02fr .98fr;gap:clamp(20px,3vw,40px);align-items:start;margin-top:clamp(26px,3.4vw,40px)}
@@ -624,7 +632,7 @@ window.CFG = {
     </div>
 
     <div class="figs rv-s">
-      <div class="fig"><b data-count="22844330" data-prefix="₩">₩22 844 330</b><span>Продажи за месяц</span></div>
+      <div class="fig"><b data-count="22844330" data-prefix="₩">₩22 844 330</b><span>Продажи за месяц</span></div>
       <div class="fig"><b data-count="1733">1 733</b><span>Заказа за месяц</span></div>
       <div class="fig"><b data-count="69" data-prefix="+" data-suffix="%">+69%</b><span>Рост к прошлому месяцу</span></div>
       <div class="fig"><b data-count="2">2</b><span>Магазина веду сейчас</span></div>
@@ -672,7 +680,7 @@ window.CFG = {
         <h3>Подойдёт, если вы</h3>
         <ul>
           <li>живёте в Корее и можете открыть кабинет продавца</li>
-          <li>готовы вложить в первую партию товара от ₩500 000</li>
+          <li>готовы вложить в первую партию товара от ₩500 000</li>
           <li>можете уделять обучению 5–7 часов в неделю</li>
           <li>хотите доход в вонах без потолка</li>
           <li>готовы делать по инструкции, а не спорить с системой</li>
@@ -749,19 +757,19 @@ window.CFG = {
       <!-- Июньский скриншот. Если файла store-june.webp нет,
            блок скрывается сам и страница не ломается. -->
       <figure class="shot" id="shotJune">
-        <figcaption class="shot-b">За месяц · 01–30 <b>₩22 844 330</b></figcaption>
-        <div class="shot-w" data-zoom><img id="imgJune" src="store-june.webp" width="2008" height="496" alt="Кабинет Coupang за месяц: 37.59K посетителей, 1 733 заказа, продажи ₩22 844 330" loading="lazy" decoding="async"></div>
+        <figcaption class="shot-b">За месяц · 01–30 <b>₩22 844 330</b></figcaption>
+        <div class="shot-w" data-zoom><img id="imgJune" src="store-june.webp" width="2008" height="496" alt="Кабинет Coupang за месяц: 37.59K посетителей, 1 733 заказа, продажи ₩22 844 330" loading="lazy" decoding="async"></div>
         <figcaption class="shot-c">37 590 посетителей · 4 849 добавлений в корзину · 1 733 заказа · конверсия 3.27% · продажи +69.22% к прошлому месяцу. Период виден прямо на скриншоте.</figcaption>
       </figure>
 
       <figure class="shot">
-        <figcaption class="shot-b">Магазин 1 · <span data-cfg="period1">май</span> <b>₩18 515 270</b></figcaption>
-        <div class="shot-w" data-zoom><img src="store-1.webp" width="2160" height="368" alt="Кабинет Coupang, магазин 1: 28.21K посетителей, 1 448 заказов, продажи ₩18 515 270" loading="lazy" decoding="async"></div>
+        <figcaption class="shot-b">Магазин 1 · <span data-cfg="period1">май</span> <b>₩18 515 270</b></figcaption>
+        <div class="shot-w" data-zoom><img src="store-1.webp" width="2160" height="368" alt="Кабинет Coupang, магазин 1: 28.21K посетителей, 1 448 заказов, продажи ₩18 515 270" loading="lazy" decoding="async"></div>
         <figcaption class="shot-c">28 210 посетителей · 4 446 добавлений в корзину · 1 448 заказов · конверсия 3.59% · рост +597%</figcaption>
       </figure>
       <figure class="shot">
-        <figcaption class="shot-b">Магазин 2 · <span data-cfg="period2">май</span> <b>₩7 343 490</b></figcaption>
-        <div class="shot-w" data-zoom><img src="store-2.webp" width="2160" height="358" alt="Кабинет Coupang, магазин 2: 9 860 посетителей, 553 заказа, продажи ₩7 343 490" loading="lazy" decoding="async"></div>
+        <figcaption class="shot-b">Магазин 2 · <span data-cfg="period2">май</span> <b>₩7 343 490</b></figcaption>
+        <div class="shot-w" data-zoom><img src="store-2.webp" width="2160" height="358" alt="Кабинет Coupang, магазин 2: 9 860 посетителей, 553 заказа, продажи ₩7 343 490" loading="lazy" decoding="async"></div>
         <figcaption class="shot-c">9 860 посетителей · 1 521 добавление в корзину · 553 заказа · конверсия 3.92%. Нажмите на любой скриншот, чтобы увеличить.</figcaption>
       </figure>
     </div>
@@ -864,7 +872,7 @@ window.CFG = {
           <div class="case-h"><div class="av">Н</div><div><div class="case-n">Наталья</div><div class="case-c">Быстрый старт</div></div></div>
           <blockquote>«Сначала сомневалась, но потом не поверила своим глазам, когда увидела продажи.»</blockquote>
         </div>
-        <div class="case-r">₩8 000 000 <span>за 7 дней</span></div>
+        <div class="case-r">₩8 000 000 <span>за 7 дней</span></div>
       </article>
       <article class="case">
         <div class="case-b">
@@ -873,7 +881,7 @@ window.CFG = {
           <div class="jr"><span class="jt a">После</span><p>Начал с дропшиппинга, вложил в товар, вышел на оборот более ₩4 млн</p></div>
         </div>
         <div class="case-img" data-zoom><img src="case-viktor.webp" width="1400" height="788" alt="Результат Виктора в кабинете Coupang" loading="lazy" decoding="async"></div>
-        <div class="case-r">₩4 118 330 <span>оборот</span></div>
+        <div class="case-r">₩4 118 330 <span>оборот</span></div>
       </article>
       <article class="case">
         <div class="case-b">
@@ -881,7 +889,7 @@ window.CFG = {
           <blockquote>«Андрей даёт больше практики, а не теории. Я полностью окупила обучение за 3 недели.»</blockquote>
         </div>
         <div class="case-img" data-zoom><img src="case-irina.webp" width="1400" height="788" alt="Результат Ирины в кабинете Coupang" loading="lazy" decoding="async"></div>
-        <div class="case-r">₩3 992 500 <span>8 товаров</span></div>
+        <div class="case-r">₩3 992 500 <span>8 товаров</span></div>
       </article>
       <article class="case">
         <div class="case-b">
@@ -890,21 +898,21 @@ window.CFG = {
           <div class="jr"><span class="jt a">После</span><p>Разблокировали, прошла обучение, сделала первые продажи</p></div>
         </div>
         <div class="case-img" data-zoom><img src="case-dilya.webp" width="1400" height="788" alt="Результат Дили в кабинете Coupang" loading="lazy" decoding="async"></div>
-        <div class="case-r">₩2 809 900 <span>продажи</span></div>
+        <div class="case-r">₩2 809 900 <span>продажи</span></div>
       </article>
       <article class="case">
         <div class="case-b">
           <div class="case-h"><div class="av">Ю</div><div><div class="case-n">Юлия</div><div class="case-c">Первые дни продаж</div></div></div>
           <blockquote>«Самое главное — надо подобрать всё отдельно и смело. Спасибо Андрею!»</blockquote>
         </div>
-        <div class="case-r">₩1 330 000 <span>за 2 дня</span></div>
+        <div class="case-r">₩1 330 000 <span>за 2 дня</span></div>
       </article>
       <article class="case">
         <div class="case-b">
           <div class="case-h"><div class="av">Дм</div><div><div class="case-n">Дмитрий</div><div class="case-c">Один товар, первые дни</div></div></div>
           <blockquote>«У меня на данный момент 800к в целом. Сегодня ещё загрузил один товар.»</blockquote>
         </div>
-        <div class="case-r">₩800 000 <span>за 3 дня</span></div>
+        <div class="case-r">₩800 000 <span>за 3 дня</span></div>
       </article>
     </div>
 
@@ -949,8 +957,8 @@ window.CFG = {
           <tr><th>Нужен корейский</th><td>Да</td><td>Да</td><td class="win">Нет</td></tr>
           <tr><th>Большие вложения</th><td>Нет</td><td>Да</td><td class="win">Нет</td></tr>
           <tr><th>Аренда и штат</th><td>—</td><td>Да</td><td class="win">Нет</td></tr>
-          <tr><th>Масштабирование</th><td>Медленное</td><td>Сложное</td><td class="win">Простое</td></tr>
-          <tr><th>Доход в вонах</th><td>Ограничен</td><td>Рискованный</td><td class="win">Растущий</td></tr>
+          <tr><th>Масштаби&shy;рование</th><td>Медленное</td><td>Сложное</td><td class="win">Простое</td></tr>
+          <tr><th>Доход в вонах</th><td>Ограничен</td><td>Риско&shy;ванный</td><td class="win">Растущий</td></tr>
         </tbody>
       </table>
     </div>
@@ -963,7 +971,7 @@ window.CFG = {
     <div class="rv">
       <span class="kick">Обо мне</span>
       <h2>Андрей</h2>
-      <p class="lead" style="margin-top:14px">Живу в Корее и веду два магазина на Coupang. За месяц — <strong>₩22 844 330</strong> продаж и <strong>1 733</strong> заказа. Не тренер по продажам, а действующий продавец.</p>
+      <p class="lead" style="margin-top:14px">Живу в Корее и веду два магазина на Coupang. За месяц — <strong>₩22 844 330</strong> продаж и <strong>1 733</strong> заказа. Не тренер по продажам, а действующий продавец.</p>
       <p style="margin-top:22px;color:var(--txt);font-weight:700">Я сам прошёл:</p>
       <div class="obj" style="margin-top:12px">
         <div class="obj-i"><h4>Ошибки с товарами</h4><p>Закупал не то и не тогда. Знаю, как это выглядит изнутри.</p></div>
@@ -1003,7 +1011,7 @@ window.CFG = {
         <div class="p-now"><i>₩</i><span id="pNow">1 500 000</span></div>
         <ul class="incl">
           <li>Все 8 модулей · 8 недель</li>
-          <li><strong>Бонус:</strong> дропшиппинг и ретейл-арбитраж — ценность ₩500 000</li>
+          <li><strong>Бонус:</strong> дропшиппинг и ретейл-арбитраж — ценность ₩500 000</li>
           <li>Открытие кабинета продавца до старта</li>
           <li>Еженедельные групповые созвоны со мной</li>
           <li>Закрытый Telegram-чат с моими ответами</li>
@@ -1026,7 +1034,7 @@ window.CFG = {
           <div class="calc-row">
             <label for="cAvg">Средний чек товара</label>
             <input type="range" id="cAvg" min="10000" max="80000" step="1000" value="25000">
-            <span class="calc-v" id="cAvgV">₩25 000</span>
+            <span class="calc-v" id="cAvgV">₩25 000</span>
           </div>
           <div class="calc-row">
             <label for="cMarg">Ваша наценка</label>
@@ -1082,7 +1090,7 @@ window.CFG = {
     </div>
     <div class="faq rv-s">
       <details><summary>Нужно ли знать корейский?</summary><div class="a">Нет. Я сам веду два магазина без свободного корейского. В системе есть инструменты и шаблоны, которые полностью закрывают этот вопрос, плюс отдельный модуль про нейросети.</div></details>
-      <details><summary>Сколько нужно денег на старт?</summary><div class="a">От ₩500 000–1 000 000 на первую закупку товара. Я показываю, как начинать с небольших партий и наращивать — именно так я сам начинал.</div></details>
+      <details><summary>Сколько нужно денег на старт?</summary><div class="a">От ₩500 000–1 000 000 на первую закупку товара. Я показываю, как начинать с небольших партий и наращивать — именно так я сам начинал.</div></details>
       <details><summary>Можно купить не весь курс, а один модуль?</summary><div class="a">Да, цена каждого модуля указана в программе. Но в отдельные модули не входят созвоны, проверка ваших действий и закрытый чат — это только в полном пакете.</div></details>
       <details><summary>Как проходит обучение?</summary><div class="a">Видеоуроки в своём темпе, еженедельные групповые созвоны со мной и закрытый Telegram-чат. Разбираю кейсы каждую неделю лично.</div></details>
       <details><summary>Сколько времени нужно в неделю?</summary><div class="a">5–7 часов. Один модуль в неделю плюс практика. Если неделя выпала — материалы остаются, догоните.</div></details>
@@ -1158,8 +1166,8 @@ var fine=matchMedia('(hover:hover) and (pointer:fine)').matches;
 var canAnim=!!(window.Element&&Element.prototype.animate);
 var EASE='cubic-bezier(.2,.7,.3,1)';
 
-function won(n){return '₩'+String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g,' ');}
-function sp(n){return String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g,' ');}
+function won(n){return '₩'+String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g,'\u00a0');}
+function sp(n){return String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g,'\u00a0');}
 
 /* ── Настройки в разметку ────────────────────────────────── */
 doc.querySelectorAll('[data-cfg]').forEach(function(el){
@@ -1228,7 +1236,7 @@ if(box){
       : 'Полный пакет + всё сопровождение';
     var note=doc.getElementById('sumNote');
     if(note) note.textContent =
-      'Сюда входит бонусный модуль на ₩500 000. И это без учёта ' + unknown + ' модул' +
+      'Сюда входит бонусный модуль на ₩500 000. И это без учёта ' + unknown + ' модул' +
       (unknown===1?'я':'ей') + ', которые отдельно не продаются вовсе — они есть только в полном курсе.';
   }
   /* цены в карточке участия */
